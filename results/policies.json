@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "937abf8eeeedec9ee05fb8ab",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.8,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "eb72ee41db5524105be02108",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "4e9630f4d54ac472ecf3011a",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "24762d88fb040dfbdd4568f5",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.7,
+      "V2": 0.7,
+      "V3": 0.9,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "ed26fa443567a21f00a45e62",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "98529ee68785a39f54bdd25d",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "f41c14c532bf386fd9c8af18",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "32e0130d5b11d74e67e24a4f",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "661d2d6de82a432454391017",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.7,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "044748580525d3529d590603",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "0e8d5712ed4c4059c1e3d959",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "3084b7081fde01c2f325026d",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "b2613f94cc6c1d0c4067d267",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "59ab93447cd535549f6e0aae",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "51e86058d216a2f79042d107",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "05d99b6633482d8ee94f099e",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "2fd4988683118e5c72d9fac4",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "921014b9905ac3cf75949c77",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.8,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "bbc77561ea8ee840760ea21e",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "0f2e6c75f7a6c3b2cd6195a4",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.8,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "af367866d52fb0e8ea0c6c7f",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "a35d0c1c8591a435247fbcd6",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "37ab4d89f3a0af5b27f23248",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "9fb01346f6a680deb8f5ec0b",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "c6febcfda60a5dcdf6669db1",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "e9cfcf0128106ba57682ed05",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "c2c6f03e98dd38d5e42d7c9d",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "89247d33a626734207bbfe99",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "a761c59afd2fb4f63f395dc3",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "01a470e2f06540cb94e2c445",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "af6adb4a3259ecca4202391a",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "3b7e59dc6dee9ad0c38eb3c9",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.7,
+      "V3": 0.8,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "4f08e160d7231b62a0d9a403",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "f752e4694aa713fd255f8759",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "e0a4535005a5f7b9c655f81f",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "c674a49e488df32d22b29c69",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "d163c9c4a1dd3e391b6d006e",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "5896e62a75d0182d57719785",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "66a36b4d3ad7b521b2407de1",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "b4986a3643019d919eda1d23",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "9d29a4a20fb702d41a07f5aa",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "65d7df9511cfb02231df314f",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "0bb277d538c880285519f42c",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "f2456cfa665e9370181da464",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.8,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "f5cb946bbee2776c6149a393",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "0c5223fe1643cb06d6b0dd0c",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "18a8c556b5bd0d51f0c25fe9",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "f2c513ed10e4176f5241f824",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "8df7df850dd1a545b38480ae",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "e3f21c98a7e2e9ad00efbfa0",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "425208665d3ddcecf83a0082",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "afce07337139021544975209",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "1842a4a116c72cd58d1fbbb4",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "5d5cb9d605f7cfcf1a875ec7",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "9979681d1b1852f2b72f92e2",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.8,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "f4547e2fc549d4cd77347cc8",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "61404b5989803b9f4baa6f28",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "c540fb8bb032f0be1dd1385e",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "7fb3976fefd24ac89076da6d",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "366fc5d7cc28cdd759379cc9",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "44b7c89697764b40d929745b",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "54ff07c993c10e1c211d6ba3",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.7,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "4bec1d3f2aebc77bb46d05c4",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.7,
+      "V3": 0.8,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "0a515ec354db7d2a216d5922",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "30e6fcecb62b131f5d2cadfd",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "0caf5c0352ec2eb009c469d7",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "4c4e3a55c158d9162ae9b3cf",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "264dac55ecf07f13818b8280",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.7,
+      "V3": 0.8,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "7b83e1512d7f7339031dcb10",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.8,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "90e430b07aba7607ca072a0a",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "fb37f267392ce9f833c0d90e",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "16a757aea9d13764c22718f9",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "9b44d9ad18a157f7e580d53a",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.8,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "01b4260ffd568af3b1adb675",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "ca7b68f14152b159ba34b6c0",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.8
+    }
+  },
+  {
+    "id": "2254ada4c65c7a10272ec82c",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "c7aaec6076dec2eb5345d44d",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "36366289f83e2f66afa4c6d8",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "b96412d3879e030c3cb49ca1",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.8,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "199d10d08281b54067437319",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "6c271118a5f6df9dc678ed43",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "3561cba00e808d96fb105173",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "9486352d4963b544e32cb279",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "4a5308acc7a535a6c34a3fa0",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "5652ebeeb09d61b087ba0660",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "dad7bf7e79bdf7b2eb51bf5c",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "fe2a88989e6b23079b42f6ec",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "100d3e509d5d91ec059ffc6d",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "d7b194de4b488f2dc421743c",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "56ba978ed107520ea723e129",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "6de48504b43e634bb7726c59",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "18c213cbc7d07816ca0d9d85",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "d72cc72a47f5276bf0439c2a",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.8,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "0832e308ecbaa6d255030fd0",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "03e577fe2906fbfcb2e0d68f",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "f52797e315d62e39afcc04d3",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.8
+    }
+  },
+  {
+    "id": "076cc2a7325e4fd94b7a88e7",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "1a463af0ed845a93a0605cb5",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "539fc9b22041081985a45c93",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "b6983f16d2aac186aa2da8f7",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.8,
+      "V2": 0.8,
+      "V3": 0.8,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "1f6d2de8ce67b2844e813d38",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "f977041449150ad29716fa0a",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "d351d9cb79934d51aa4a2987",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.8,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "45839ae85ad4617105602ffd",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "199d84feddcda2c4ff724e00",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "7676ae5dffe8dd7c05ce3b76",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "667de59de367006743250565",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.8,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "53cb8a3be6aea31fdc9ee4bd",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.7,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "5c15ebcde48086bf28191e24",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "2f24985d1ec1415ae9d435a7",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.8
+    }
+  },
+  {
+    "id": "392354d69d4d40689d677f02",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "63fbf76e54b7bd88ea5936c2",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "b8e5affe62651a311016f0fe",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "940f6449b917ec9d4a9a602f",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "ea3433c9d289a79a94627cb8",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.7,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.7,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "1af0b9b61eff542dbf15dca2",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "195d8016a55a4052aee1721c",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "c048374bbd559ecdb9529d51",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.7,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  },
+  {
+    "id": "adef0ff7bb527f10c5fba100",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.8,
+      "V4": 0.6
+    }
+  },
+  {
+    "id": "50f077e6573683d057ef3797",
+    "choices": {
+      "Fixed_0.6": 0.6,
+      "Fixed_0.7": 0.7,
+      "Fixed_0.8": 0.8,
+      "Fixed_0.9": 0.9,
+      "ValidationFixed": 0.7,
+      "Oracle": 0.6,
+      "V1": 0.6,
+      "V2": 0.6,
+      "V3": 0.6,
+      "V4": 0.7
+    }
+  }
+]

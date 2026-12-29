@@ -1,0 +1,15 @@
+apikey.txt
+.env
+models/
+audit/
+*.npy
+*.joblib
+*.jsonl
+__pycache__/
+.ipynb_checkpoints/
+data/samples.json
+data/seed.json
+data/pilot_ids.json
+results/
+!results/metrics.csv
+!results/statistics.json
