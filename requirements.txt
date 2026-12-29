@@ -1,1 +1,15 @@
-numpy>=1.26,<3
+# Dependencies observed in the experiment environment.
+# Install a CUDA-compatible PyTorch build separately if needed.
+numpy==2.3.2
+torch==2.8.0+cu128
+transformers==5.0.0
+datasets==5.2.0
+requests==2.31.0
+scikit-learn==1.10.0
+scipy==1.18.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+jupyter
+catboost==1.2.10
+lightgbm==4.7.0
+xgboost
